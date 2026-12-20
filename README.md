@@ -31,8 +31,8 @@ Open `http://127.0.0.1:8000`. The JSON endpoint is available at `http://127.0.0.
 ## Screenshots
 
 ### Main Page
-![Main page with Network tab](main-page.png)<img width="1919" height="1043" alt="зображення" src="https://github.com/user-attachments/assets/8d012178-f398-4cfb-bbb6-0eb1fc6ab0cc" />
+<img width="1919" height="1043" alt="зображення" src="https://github.com/user-attachments/assets/8d012178-f398-4cfb-bbb6-0eb1fc6ab0cc" />
 
 
 ### API Endpoint (`/api/hello`)
-![API hello JSON response](api-hello.png)<img width="1919" height="1041" alt="зображення" src="https://github.com/user-attachments/assets/8c6cbce8-c284-4778-b7b1-e02140385c5d" />
+<img width="1919" height="1041" alt="зображення" src="https://github.com/user-attachments/assets/8c6cbce8-c284-4778-b7b1-e02140385c5d" />
